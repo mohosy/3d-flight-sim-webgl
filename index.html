@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Flight Simulator - WebGL</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="hud__title">3D Flight Simulator</div>
+      <div class="hud__row">
+        <span>Speed</span>
+        <span id="hud-speed">0</span>
+      </div>
+      <div class="hud__row">
+        <span>Altitude</span>
+        <span id="hud-altitude">0</span>
+      </div>
+      <div class="hud__row">
+        <span>Heading</span>
+        <span id="hud-heading">0</span>
+      </div>
+      <div class="hud__row">
+        <span>Throttle</span>
+        <span id="hud-throttle">0%</span>
+      </div>
+      <div class="hud__divider"></div>
+      <div class="hud__controls">
+        <div><strong>W/S</strong> Pitch</div>
+        <div><strong>A/D</strong> Roll</div>
+        <div><strong>Q/E</strong> Yaw</div>
+        <div><strong>Shift/Ctrl</strong> Throttle</div>
+        <div><strong>Space</strong> Autolevel</div>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <div class="overlay__panel">
+        <h1>3D Flight Simulator</h1>
+        <p>Fly a procedural world with a lightweight WebGL flight model and terrain system.</p>
+        <button id="start-btn">Start Flight</button>
+      </div>
+    </div>
+
+    <canvas id="scene"></canvas>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
